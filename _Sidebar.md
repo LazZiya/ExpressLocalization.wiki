@@ -5,6 +5,6 @@
 
 #### Resource Files
 - [Creating Resources Folder](https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources-Folder)
-- [One resource file for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
-- [Two resource file for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
-- [Four resource file for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
+- [One Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
+- [Two Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
+- [Four Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
