@@ -1,9 +1,4 @@
-### 1 - install LazZiya.ExpressLocalization nuget
-````
-Install-Package LazZiya.ExpressLocalization
-````
-
-### 2 - Configure ExpressLocalization
+### 1 - Configure ExpressLocalization
 ````cs
 using System.Globalization;
 using LazZiya.ExpressLocalization;
@@ -36,7 +31,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ````
 
-### 3 - Use RequestLocalization middleware :
+### 2 - Use RequestLocalization middleware :
 Then configure the app to use RequestLocalizationMiddleware :
 ````cs
 public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
