@@ -8,7 +8,8 @@ All we have to do is just provide an error message to the relevant attribute or 
 public string Name { get; set; }
 ````
 
-And for easier implementation, you can find all default framework error messages for data annotations, model binding and identity errors predefined under [`LazZiya.ExpressLocalization.Messages`][3] namespace.
+### Default Error Messages
+For easy implementation, all default framework error messages of data annotations, model binding and identity errors are predefined under [`LazZiya.ExpressLocalization.Messages`][3] namespace.
 
 So we can use the already defined messages as below:
 
@@ -22,6 +23,7 @@ public string Name { get; set; }
 
 See all [`DataAnnotationsErrorMessages`][4]
 
+### Customizing Error Messages
 You are still able to provide custom validation messages as below:
 ````cs
 [Required(ErrorMessage = "Ooops! The {0} field is necessary to continue...")]
