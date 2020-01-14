@@ -9,11 +9,11 @@ First we need to create a folder to keep all resource files in one place. So cre
 
 ## Setup method
 You are free to choose how many resource files will be used to handle localized strings for each culture.
-- [One resource file for each culture](#one-resource-file-for-each-culture)
-- [Two resource files for each culture](#two-resource-files-for-each-culture)
-- [Four resource files for each culture](#four-resource-files-for-each-culture)
+- [A - One resource file for each culture](#a-one-resource-file-for-each-culture)
+- [B - Two resource files for each culture](#b-two-resource-files-for-each-culture)
+- [C - Four resource files for each culture](#c-four-resource-files-for-each-culture)
 
-### One resource file for each culture:
+### A - One resource file for each culture:
 All localized strings for views, data annotations, identity errors ...etc. will take place in one resource file.
 - Create empty class and name it `LocalizationResource.cs`
 - Setup ExpressLocalization to use one resource file:
@@ -28,7 +28,7 @@ services.AddRazorPages
   - LocalizationResource.tr.resx
   - LocalizationResource.ar.resx
 
-### Two resource files for each culture:
+### B - Two resource files for each culture:
 Some localized resources are fixed for all projects (e.g.: Data annotations errors, identity errors, model binding errors). So, it can be useful to have separate resource file for these framework messages, and another resource file for views.
 - Create empty class for framework messages under _LocalizationResources_ folder and name it: `ExpressLocalizationResource.cs`
 - Create empty class for views localization under _LocalizationResources_ folder and name it: `ViewLocalizationResource.cs`
@@ -48,7 +48,7 @@ services.AddRazorPages
     - ExpressLocalizationResource.ar.resx
     - ViewLocalizationResource.ar.resx
 
-### Four resource files for each culture:
+### C - Four resource files for each culture:
 If you still want to split error messages to different resource files, you can create a resource file for each type as below:
 - Create a dummy class for views localization `ViewLocalizationResource.cs`
 - Create a dummy class for data annotations errors localization `DataAnnotationsLocalizationResource.cs`
