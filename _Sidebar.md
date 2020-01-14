@@ -14,5 +14,5 @@
 - [Using SharedCultureLocalizer](https://github.com/LazZiya/ExpressLocalization/wiki/SharedCultureLocalizer)
 
 #### DataAnnotations Localization
-- [Using Default Attributes](https://github.com/LazZiya/ExpressLocalization/wiki/DataAnnotations-Localization-Using_Default-Attributes)
-- [Using Express Attributes](https://github.com/LazZiya/ExpressLocalization/wiki/DataAnnotations-Localization-Using_Express-Attributes)
+- [Using Default Attributes](https://github.com/LazZiya/ExpressLocalization/wiki/DataAnnotations-Localization-Using-Default-Attributes)
+- [Using Express Attributes](https://github.com/LazZiya/ExpressLocalization/wiki/DataAnnotations-Localization-Using-Express-Attributes)
