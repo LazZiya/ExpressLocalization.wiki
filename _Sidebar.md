@@ -19,4 +19,4 @@
 
 ### Client Side Validation
 - [Validation Messages](https://github.com/LazZiya/ExpressLocalization/wiki/Client-Side-Validation-Messages)
-- [Validating Localized Input](https://github.com/LazZiya/ExpressLocalization/wiki/Valiating-Localized-Input)
+- [Validating Localized Input](https://github.com/LazZiya/ExpressLocalization/wiki/Validating-Localized-Input)
