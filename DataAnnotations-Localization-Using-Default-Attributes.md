@@ -22,7 +22,17 @@ public string Name { get; set; }
 
 See all [`DataAnnotationsErrorMessages`][4]
 
+You are still able to provide custom validation messages as below:
+````cs
+[Required(ErrorMessage = "Ooops! The {0} field is necessary to continue...")]
+[Display(Name = "Full name")]
+public string Name { get; set; }
+````
+
+> Notice : depending on `ExpressLocalization` setup, the error messages must be defined in the relevant resource file for DataAnnotations. For more details see [Creating Resources][5].
+
 [1]:https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-Razor-Pages
 [2]:https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-mvc
 [3]:https://github.com/LazZiya/ExpressLocalization/tree/master/LazZiya.ExpressLocalization/Messages
 [4]:https://github.com/LazZiya/ExpressLocalization/blob/master/LazZiya.ExpressLocalization/Messages/DataAnnotationsErrorMessages.cs
+[5]:https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources
