@@ -1,4 +1,4 @@
-### 1 - Configure ExpressLocalization
+Configure _ExpressLocalization_ in `startup.cs`:
 ````cs
 using System.Globalization;
 using LazZiya.ExpressLocalization;
@@ -31,8 +31,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ````
 
-### 2 - Use RequestLocalization middleware :
-Then configure the app to use RequestLocalizationMiddleware :
+Use `RequestLocalization` middleware :
 ````cs
 public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 {
