@@ -1,5 +1,5 @@
 - [Home](https://github.com/LazZiya/ExpressLocalization/wiki)
-#### Setup
+#### Express Setup
 - [Setup for Razor Pages](https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-Razor-Pages)
 - [Setup for MVC](https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-mvc)
 
