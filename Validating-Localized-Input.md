@@ -14,9 +14,10 @@ Install-Package LazZiya.TagHelpers
 @addTagHelper *, LazZiya.TagHelpers
 ````
 
-- Insert the html tag inside `Scripts` section:
+- Insert the html tag inside `Scripts` section just after validation scripts partial:
 ````html
 @section Scripts {
+    <partial name="_ValidationScriptsPartial" />
     <localization-validation-scripts></localization-validation-scripts>
 }
 ````
