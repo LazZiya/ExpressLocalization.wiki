@@ -9,6 +9,6 @@ First we need to create a folder to keep all resource files in one place. So cre
 
 ## Setup method
 You are free to choose how many resource files will be used to handle localized strings for each culture.
-- [A - One resource file for each culture](#a---one-resource-file-for-each-culture)
-- [B - Two resource files for each culture](#b---two-resource-files-for-each-culture)
-- [C - Four resource files for each culture](#c---four-resource-files-for-each-culture)
+- [A - One resource file for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
+- [B - Two resource files for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
+- [C - Four resource files for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
