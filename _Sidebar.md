@@ -4,7 +4,7 @@
 - [Setup for MVC](https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-mvc)
 
 #### Resource Files
-- [Creating Resources Folder](https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources-Folder)
+- [Creating Resources](https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources)
 - [One Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
 - [Two Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
 - [Four Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
