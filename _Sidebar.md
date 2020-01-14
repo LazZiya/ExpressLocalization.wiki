@@ -18,5 +18,5 @@
 - [Using Express Attributes](https://github.com/LazZiya/ExpressLocalization/wiki/DataAnnotations-Localization-Using-Express-Attributes)
 
 ### Client Side Validation
-- [Validation Errors](https://github.com/LazZiya/ExpressLocalization/wiki/Client-Side-Validation-Errors)
+- [Validation Messages](https://github.com/LazZiya/ExpressLocalization/wiki/Client-Side-Validation-Messages)
 - [Validating Localized Input](https://github.com/LazZiya/ExpressLocalization/wiki/Valiating-Localized-Input)
