@@ -1,0 +1,1 @@
+Some input fields may require to be localized e.g. decimal numbers, dates, ...etc.
