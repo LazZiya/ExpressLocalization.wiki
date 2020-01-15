@@ -12,7 +12,7 @@ _ExpressLocalization_ is using the below order for request culture providers:
 In order to restrict culture fallback to route culture provider only use below implementation in startup:
 ````cs
 services.AddRazorPages()
-        .AddExpressLocalization<ExpressLocalizationResource, ViewLocalizationResource>(ops =>
+        .AddExpressLocalization<LocalizationResource>(ops =>
         {
             // Use only route segment culture provider
              ops.UseAllCultureProviders = false;
