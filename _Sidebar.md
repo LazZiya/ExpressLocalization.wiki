@@ -8,7 +8,7 @@
 - [Creating Resources](https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources)
 - [One Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
 - [Two Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
-- [Four Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
+- [Four Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
 
 #### Views Localization
 - [Using Localize TagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper)
