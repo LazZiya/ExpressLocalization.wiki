@@ -10,7 +10,7 @@ services.AddRazorPages
         /* options */
     });
 ````
-- Create two resource files for each culture and let the filename be like `{dummy class name}.{culture name}` e.g.:
+- Create two resource files for each culture `DummyClassName.Culture-Name.resx` e.g.:
   - Turkish culture:
     - ExpressLocalizationResource.tr.resx
     - ViewLocalizationResource.tr.resx
