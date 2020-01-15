@@ -25,4 +25,4 @@
 #### Miscellaneous
 - [Culture Fallback Behavior](https://github.com/LazZiya/ExpressLocalization/wiki/Culture-Fallback-Behavior)
 - [Identity RedirectTo Paths](https://github.com/LazZiya/ExpressLocalization/wiki/Identity-RedirectTo-Paths)
-- [Language Navigation TagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Language-Navigation-TagHelper)
+- [Language Navigation](https://github.com/LazZiya/ExpressLocalization/wiki/Language-Navigation-TagHelper)
