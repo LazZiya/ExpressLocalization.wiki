@@ -17,15 +17,15 @@ public void ConfigureServices(IServiceCollection services)
     };
 
     services.AddRazorPages()
-        .AddExpressLocalization<ExpressLocalizationResource>(
-            exOps =>
+        .AddExpressLocalization<LocalizationResource>(
+            ops =>
             {
-                exOps.ResourcesPath = "LocalizationResources";
-                exOps.RequestLocalizationOptions = ops =>
+                ops.ResourcesPath = "LocalizationResources";
+                ops.RequestLocalizationOptions = o =>
                 {
-                    ops.SupportedCultures = cultures;
-                    ops.SupportedUICultures = cultures;
-                    ops.DefaultRequestCulture = new RequestCulture("en");
+                    o.SupportedCultures = cultures;
+                    o.SupportedUICultures = cultures;
+                    o.DefaultRequestCulture = new RequestCulture("en");
                 };
             });
 }
