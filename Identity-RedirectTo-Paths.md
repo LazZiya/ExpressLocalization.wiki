@@ -1,9 +1,9 @@
 _ExpressLocalization_ will automatically configure app cookie to add culture value to the redirect path when redirect events are invoked.
 
 The default events and paths are: 
-- OnRedirectToLogin : "{culture}/Identity/Account/Login/"
-- OnRedirectToLogout : "{culture}/Identity/Account/Logout/"
-- OnRedirectToAccessDenied : "{culture}/Identity/Account/AccessDenied/"
+- OnRedirectToLogin : `{culture}/Identity/Account/Login/`
+- OnRedirectToLogout : `{culture}/Identity/Account/Logout/`
+- OnRedirectToAccessDenied : `{culture}/Identity/Account/AccessDenied/`
 
 You can define custom paths for login, logout and access denied using _ExpressLocalization_ as below:
 
