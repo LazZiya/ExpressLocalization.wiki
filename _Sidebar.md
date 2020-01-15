@@ -21,3 +21,7 @@
 #### Client Side Validation
 - [Validation Messages](https://github.com/LazZiya/ExpressLocalization/wiki/Client-Side-Validation-Messages)
 - [Validating Localized Input](https://github.com/LazZiya/ExpressLocalization/wiki/Validating-Localized-Input)
+
+#### Miscellaneous
+- [Culture Fallback Behavior](https://github.com/LazZiya/ExpressLocalization/wiki/Culture-Fallback-Behavior)
+- [Identity RedirectTo Paths](https://github.com/LazZiya/ExpressLocalization/wiki/Identity-RedirectTo-Paths)
