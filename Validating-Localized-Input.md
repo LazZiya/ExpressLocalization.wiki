@@ -31,13 +31,6 @@ services.AddTransient<ITagHelperComponent, LocalizationValidationScriptsTagHelpe
 
 The output of this tag helper is **culture aware** validation scripts, that's mean; depending on the current culture the relevant scripts will be loaded by the tag helper. 
 
-
-> Notice : If you want to use this tag helper without using ExpressLocalization, you need to manually register it in `startup.cs`:
-````cs
-// Required only when used without LazZiya.ExpressLocalization
-services.AddTransient<ITagHelperComponent, LocalizationValidationScriptsTagHelperComponent>();
-````
-
 > Below code provided just for info. You don't have to write it manually, it will be produced automatically by using [`localization-validation-scripts`] tag helper.
 
 ````html
