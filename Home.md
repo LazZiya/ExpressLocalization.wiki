@@ -21,7 +21,7 @@ _ExpressLocalization_ does all below localization settings easily:
 
 Some options requires installing additional nuget packages like : 
 - [LazZiya.TagHelpers][5]
-- [LazZiya.TagHelpers.Localization][6]
+- [LazZiya.TagHelpers.Localization][6] (only for v3.2 and earlier)
 
 [1]:https://github.com/LazZiya/ExpressLocalization/blob/master/LazZiya.ExpressLocalization/RouteSegmentCultureProvider.cs
 [3]:https://github.com/LazZiya/ExpressLocalization/blob/master/LazZiya.ExpressLocalization/SharedCultureLocalizer.cs
