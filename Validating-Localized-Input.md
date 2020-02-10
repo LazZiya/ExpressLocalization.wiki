@@ -1,4 +1,4 @@
-Some input fields may need to be localized (decimal numbers, dates, ...etc.). But without client side localizing libraries this could make problems with different cultures (e.g. decimal numbers 1.23 and 1,23).
+Some input fields need to be localized (decimal numbers, dates, ...etc.). But without client side localizing libraries this could make problems with different cultures (e.g. decimal numbers 1.23 and 1,23).
 
 Validating localized input requires a couple of additional scripts _for each culture_ to be included under the form. For more details see [How to install client side validation scripts article][1].
 
@@ -7,6 +7,13 @@ If you had a look at that article you must noticed that there is a lot of work t
 - Install `LazZiya.TagHelpers` from nuget:
 ````
 Install-Package LazZiya.TagHelpers
+````
+
+- Register in startup _only for v4.0 and newer, earlier versions doesn't require this step_
+````cs
+@using LazZiya.TagHelpers
+
+services.AddTransient<ITagHelperComponent, LocalizationValidationScriptsTagHelperComponent>();
 ````
 
 - Add to __ViewImports.cshtml_:
