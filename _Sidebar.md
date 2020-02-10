@@ -13,8 +13,8 @@
 - [Four Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
 
 #### Views Localization
-- [Using Localize TagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper)
-- [Using ISharedCultureLocalizer](https://github.com/LazZiya/ExpressLocalization/wiki/SharedCultureLocalizer)
+- [Localize TagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper)
+- [ISharedCultureLocalizer](https://github.com/LazZiya/ExpressLocalization/wiki/SharedCultureLocalizer)
 
 #### DataAnnotations Localization
 - [Using Default Attributes](https://github.com/LazZiya/ExpressLocalization/wiki/DataAnnotations-Localization-Using-Default-Attributes)
