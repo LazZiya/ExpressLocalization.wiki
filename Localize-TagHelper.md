@@ -1,4 +1,10 @@
-Localize views contents using `LocalizeTagHelper` (recommended)
+Localize views using `LocalizeTagHelper`, first it must be added to `_ViewImports.cshtml_
+````razor
+@addTagHelper *, LazZiya.ExpressLocalization
+````
+
+> `LocalizeTagHelper` is included in `LazZiya.ExpressLocalization` starting from v4.0, for earlier versions it must be installed separately. See the bottom of this page for instructions.
+
 
 Use `<localize>` tag or `localize-content` property inside any html tag to localize its contents
 ````html
@@ -30,6 +36,7 @@ Localize a text with arguments using `localize-args`
 @{
     var args = new[] { "http://demo.ziyad.info", 8 }
 }
+
 <p localize-args="@args">
     Visit {0} to see a total of {1} demos
 </p>
