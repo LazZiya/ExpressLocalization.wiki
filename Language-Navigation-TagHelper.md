@@ -15,7 +15,7 @@ Add the language dropdown to `_Layout.cshtml` or any other place you want:
 <language-nav></language-nav>
 ````
 
-Basically, this is enough to create a language dropdown that is able to switch the culture and set new culture value in the url. But to save the current culture value in a cookie as well, we need to do two additional steps.
+Basically, this is enough to create a language dropdown that is able to switch the culture and set new culture value in the url. But to save the current culture value in a cookie as well, we need two additional steps.
 
 1- Create the handler that will save the culture value to cookie. E.g. create it under `Index.cshtml.cs`:
 
@@ -42,7 +42,7 @@ public IActionResult(string cltr, string returnUrl)
 ````
 
 2- Set the culture cookie handler url in the language-nav taghelper:
-````cs
+````html
 <language-nav cookie-handler-url="@Url.Page("/Index", "SetCultureCookie", new { area="", cltr="{0}", returnUrl="{1}" })"></language-nav>
 ````
 
