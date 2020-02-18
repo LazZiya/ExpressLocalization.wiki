@@ -1,14 +1,19 @@
 ### One resource file for each culture:
 All localized strings for views, data annotations, identity errors ...etc. will take place in one resource file.
-- Create empty class and name it `LocalizationResource.cs`
-- Setup ExpressLocalization to use one resource file:
+- Create empty class and name it `LocSource.cs`
+````cs
+public class LocSource
+{
+}
+````
+- Setup `ExpressLocalization` to use one resource file:
 ````cs
 services.AddRazorPages
-    .AddExpressLocalization<LocalizationResource>(ops => 
+    .AddExpressLocalization<LocSource>(ops => 
     {
         /* options */
     });
 ````
-- Create one resource file for each culture `DummyClassName.Culture-Name.resx` e.g.:
-  - LocalizationResource.tr.resx
-  - LocalizationResource.ar.resx
+- Create one resource file for each culture in the same folder with our dummy class `LocSource.cs`:
+  - LocSource.tr.resx
+  - LocSource.ar.resx
