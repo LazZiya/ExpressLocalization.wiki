@@ -1,25 +1,49 @@
 ### Four resource files for each culture:
 If you still want to split error messages to different resource files, you can create a resource file for each type as below:
-- Create a dummy class for views localization `ViewLocalizationResource.cs`
-- Create a dummy class for data annotations errors localization `DataAnnotationsLocalizationResource.cs`
-- Create a dummy class for model binding errors localization `ModelBindingLocalizationResource.cs`
-- Create a dummy class for identity errors localization `IdentityErrorsLocalizationResource.cs`
-- Setup ExpressLocalization to use two resource files:
+- Create a dummy class for views localization `LocSourceViews.cs`
 ````cs
-services.AddRazorPages
-    .AddExpressLocalization<ViewLocalizationResource, DataAnnotationsLocalizationResource, ModelBindingLocalizationResource, IdentityErrorsLocalizationResource>(ops => 
+public class LocSourceViews
+{
+}
+````
+
+- Create a dummy class for data annotations errors localization `LocSourceData.cs`
+````cs
+public class LocSourceData
+{
+}
+````
+
+- Create a dummy class for model binding errors localization `LocSourceModelBinding.cs`
+````cs
+public class LocSourceModelBinding
+{
+}
+````
+
+- Create a dummy class for identity errors localization `LocSourceIdentity.cs`
+````cs
+public class LocSourceIdentity
+{
+}
+````
+
+- Setup `ExpressLocalization` to use four resource files:
+````cs
+services.AddRazorPages()
+    .AddExpressLocalization<LocSourceViews, LocSourceData, LocSourceModelBinding, LocSourceDataIdentity>(ops => 
     {
         /* options */
     });
 ````
-- Create four resource files for each culture `DummyClassName.Culture-Name.resx` e.g.:
+- Create four resource files for each culture in the same folder with the dummy classes:
   - Turkish culture:
-    - ViewLocalizationResource.tr.resx
-    - DataAnnotationsLocalizationResource.tr.resx
-    - ModelBindingLocalizationResource.tr.resx
-    - IdentityErrorsLocalizationResource.tr.resx
+    - LocSourceViews.tr.resx
+    - LocSourceData.tr.resx
+    - LocSourceModelBinding.tr.resx
+    - LocSourceIdentity.tr.resx
   - Arabic culture:
-    - ViewLocalizationResource.ar.resx
-    - DataAnnotationsLocalizationResource.ar.resx
-    - ModelBindingLocalizationResource.ar.resx
-    - IdentityErrorsLocalizationResource.ar.resx
+    - LocSourceViews.ar.resx
+    - LocSourceData.ar.resx
+    - LocSourceModelBinding.ar.resx
+    - LocSourceIdentity.ar.resx
