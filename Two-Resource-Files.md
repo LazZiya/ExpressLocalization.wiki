@@ -16,7 +16,7 @@ public class LocSourceViews
 
 - Setup ExpressLocalization to use two resource files:
 ````cs
-services.AddRazorPages
+services.AddRazorPages()
     .AddExpressLocalization<LocSourceData, LocSourceViews>(ops => 
     {
         /* options */
