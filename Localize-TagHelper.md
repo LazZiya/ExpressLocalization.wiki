@@ -43,14 +43,14 @@ Force specific culture regardless the request culture
 Localize a string that contains arguments by providing the arguments using `localize-args`
 ````html
 @{
-    var args = new[] { "http://demo.ziyad.info", 8, "Asp.Net Core }
+    var args = new[] { "http://demo.ziyad.info", 8, "Asp.Net Core" }
 }
 
 <p localize-args="@args">
-    Visit <a href="{0}">demos website</a> to see a collection of {1} demos about {2}.
+    Visit <a href="{0}">demos website</a> to see a collection of {1} demos about "{2}".
 </p>
 ````
-> Localized output sample: Visit [demos website](http://demo.ziyad.info) to see a collection of 8 demos about Asp.Net Core.
+> Localized output sample: Visit [demos website](http://demo.ziyad.info) to see a collection of 8 demos about "Asp.Net Core".
 
 ### Localization resource
 Specify localization resource type using `localize-source`
