@@ -1,6 +1,6 @@
 ### One resource file for each culture:
 All localized strings for views, data annotations, identity errors ...etc. will take place in one resource file.
-- Create empty class and name it `LocSource.cs`
+- Create a new folder named "LocalizationResources" and create an empty class inside it and name it `LocSource.cs`
 ````cs
 public class LocSource
 {
