@@ -46,7 +46,7 @@ Localize a string that contains arguments by providing the arguments using `loca
     var args = new[] { "http://demo.ziyad.info", 8, "Asp.Net Core" }
 }
 
-<p localize-args="@args">
+<p localize-args="args">
     Visit <a href="{0}">demos website</a> to see a collection of {1} demos about "{2}".
 </p>
 ````
