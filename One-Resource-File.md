@@ -8,7 +8,7 @@ public class LocSource
 ````
 - Setup `ExpressLocalization` to use one resource file:
 ````cs
-services.AddRazorPages
+services.AddRazorPages()
     .AddExpressLocalization<LocSource>(ops => 
     {
         /* options */
