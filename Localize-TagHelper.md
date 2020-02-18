@@ -1,3 +1,4 @@
+### Setup
 Localize views using `LocalizeTagHelper`, first it must be added to `_ViewImports.cshtml_
 ````razor
 @addTagHelper *, LazZiya.ExpressLocalization
@@ -5,25 +6,32 @@ Localize views using `LocalizeTagHelper`, first it must be added to `_ViewImport
 
 > `LocalizeTagHelper` is included in `LazZiya.ExpressLocalization` starting from v4.0, for earlier versions it must be installed separately. See the bottom of this page for instructions.
 
+### Localize views
+Localize texts/html contents using `localize-content` attribute with any html tag
+````html
+<h1 localize-content>Sample header</h1>
 
-Use `<localize>` tag or `localize-content` property inside any html tag to localize its contents
+<p localize-content>
+    sample content...
+</p>
+````
+
+### Localize Html Tag
+Use `<localize>` html tag or to localize all its contents
 ````html
 <localize>
     <h1>Sample title</h1>
     <p>sample contents...</p>
 <localize>
 ````
-Localize any html tag with `localize-content` attribute
-````html
-<p localize-content>
-    sample content...
-</p>
-````
-Localize attributes using `localize-att-*`
+
+### Localize attributes
+Localize attributes like `title` inside `<img` tag using `localize-att-*`
 ````html
 <img src="/images/picture.jpg" localize-att-title="Picture title"/>
 ````
 
+### Specify culture
 Force specific culture regardless the request culture
 ````html
 <p localize-culture="tr">
@@ -31,18 +39,21 @@ Force specific culture regardless the request culture
 </p>
 ````
 
-Localize a text with arguments using `localize-args`
+### Provide arguments for localized contents
+Localize a string that contains arguments by providing the arguments using `localize-args`
 ````html
 @{
-    var args = new[] { "http://demo.ziyad.info", 8 }
+    var args = new[] { "http://demo.ziyad.info", 8, "Asp.Net Core }
 }
 
 <p localize-args="@args">
-    Visit {0} to see a total of {1} demos
+    Visit <a href="{0}">demos website</a> to see a collection of {1} demos about {2}.
 </p>
 ````
+> Localized output sample: Visit [demos website](http://demo.ziyad.info) to see a collection of 8 demos about Asp.Net Core.
 
-Specify localization resource using `localize-source`
+### Localization resource
+Specify localization resource type using `localize-source`
 ````html
 <p localize-source="typeof(SharedResourceType)">
     This content will be localized from a specific shared resource.
