@@ -60,12 +60,6 @@ Specify localization resource type using `localize-source`
 </p>
 ````
 
-Starting from v4.0 `localize` tag helper is included in `LazZiya.ExpressLocalization`.
-For versions earlier than v4.0 it requires installing an additional nuget package [`LazZiya.TagHelpers.Localization`][4].
+See [demo page][1].
 
-For more details see [repository][2] and [demo page][3].
-
-[1]:https://github.com/LazZiya/TagHelpers.Localization#cultureanchortaghelper
-[2]:https://github.com/LazZiya/TagHelpers.Localization
-[3]:http://demo.ziyad.info/en/localize
-[4]:https://www.nuget.org/packages/LazZiya.TagHelpers.Localization/
+[1]:http://demo.ziyad.info/en/localize
