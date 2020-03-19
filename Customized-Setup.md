@@ -36,3 +36,6 @@ services.AddRazorPages()
     // Configure identity redirect to paths (without culture value)
     .ExConfigureApplicationCookie(string loginPath, string logoutPath, string accessDeniedPath, string defCulture);
 ````
+
+### Applies to ExpressLocalization versions:
+ 4.0, 3.2, 3.1, 3.0, 2.0, 1.1, 1.0
