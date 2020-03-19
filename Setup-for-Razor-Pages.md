@@ -46,3 +46,6 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
     });
 }
 ````
+
+### Applies to ExpressLocalization versions:
+ 4.0, 3.2, 3.1, 3.0, 2.0, 1.1, 1.0
