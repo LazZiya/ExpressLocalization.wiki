@@ -57,5 +57,5 @@ The rest of the frameworks data attributes are already providing a default error
 ```` 
 
 
-### Applies to versions:
- 3.2.0
+### Applies to ExpressLocalization versions:
+ 4.0, 3.2.0
