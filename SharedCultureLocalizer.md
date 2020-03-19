@@ -14,3 +14,6 @@ But when it comes to localize long strings with html tags this approach become u
 
 [1]:https://github.com/LazZiya/ExpressLocalization/blob/master/LazZiya.ExpressLocalization/ISharedCultureLocalizer.cs
 [2]:https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper
+
+### Applies to ExpressLocalization versions:
+ 4.0
