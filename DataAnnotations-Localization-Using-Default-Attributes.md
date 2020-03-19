@@ -38,3 +38,6 @@ public string Name { get; set; }
 [3]:https://github.com/LazZiya/ExpressLocalization/tree/master/LazZiya.ExpressLocalization/Messages
 [4]:https://github.com/LazZiya/ExpressLocalization/blob/master/LazZiya.ExpressLocalization/Messages/DataAnnotationsErrorMessages.cs
 [5]:https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources
+
+### Applies to ExpressLocalization versions:
+ 4.0, 3.2, 3.1, 3.0, 2.0, 1.1, 1.0
