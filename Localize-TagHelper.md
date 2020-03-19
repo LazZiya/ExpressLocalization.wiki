@@ -63,3 +63,7 @@ Specify localization resource type using `localize-source`
 See [demo page][1].
 
 [1]:http://demo.ziyad.info/en/localize
+
+
+### Applies to ExpressLocalization versions:
+ 4.0
