@@ -27,3 +27,6 @@ You are free to choose how many resource files will be used to handle localized 
 - [A - One resource file for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
 - [B - Two resource files for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
 - [C - Four resource files for each culture](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
+
+### Applies to ExpressLocalization versions:
+ 4.0, 3.2, 3.1, 3.0, 2.0, 1.1, 1.0
