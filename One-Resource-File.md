@@ -11,7 +11,7 @@ public class LocSource
 services.AddRazorPages()
     .AddExpressLocalization<LocSource>(ops => 
     {
-        /* options */
+        /* Add options here */
     });
 ````
 - Create one resource file for each culture in the same folder with our dummy class `LocSource.cs`:
