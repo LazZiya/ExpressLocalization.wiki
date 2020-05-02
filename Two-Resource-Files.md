@@ -19,9 +19,14 @@ public class LocSourceViews
 services.AddRazorPages()
     .AddExpressLocalization<LocSourceData, LocSourceViews>(ops => 
     {
-        /* options */
+        /* Add options here*/
     });
 ````
+
+
+> Notice: the above code demonstrats only the differentiated part for localizing with two resource files, the rest of the code must be done as described in **[Setup for Razor Pages][1]**
+
+
 - Create two resource files for each culture in the same folder for our dummy classes:
   - Turkish culture:
     - LocSourceData.tr.resx
@@ -32,3 +37,5 @@ services.AddRazorPages()
 
 ### Applies to ExpressLocalization versions:
  4.0, 3.2, 3.1, 3.0, 2.0, 1.1, 1.0
+
+[1]:https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-Razor-Pages
