@@ -9,11 +9,15 @@
 - [Setup for MVC](https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-mvc)
 - [Customized Setup](https://github.com/LazZiya/ExpressLocalization/wiki/Customized-Setup)
 
-#### Resource Files
+#### Localization with Resource Files
 - [Creating Resources](https://github.com/LazZiya/ExpressLocalization/wiki/Creating-Resources)
 - [One Resource File](https://github.com/LazZiya/ExpressLocalization/wiki/One-Resource-File)
 - [Two Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
 - [Four Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
+
+#### Loclization with DB
+- [Creating Localization DB](https://github.com/LazZiya/ExpressLocalization/wiki/DB-Localization-Setup)
+- [Seed DB with Initial Values](https://github.com/LazZiya/ExpressLocalization/wiki/Seed-DB-with-Initial-Values)
 
 #### Views Localization
 - [Localize TagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper)
