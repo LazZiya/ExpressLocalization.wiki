@@ -1,0 +1,49 @@
+## Localization with DB Support
+Starting from v5 ExpressLocalization offers localization with DB support.
+
+### Setup for DB Localization
+#### 1. Add ExpressLocalization stores to the `ApplicationDbContext`:
+````cs
+public class ApplicationDbContext : IdentityDbContext
+{
+    public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
+        : base(options)
+    {
+    }
+
+    // Cultures table will hold the supported cultures entities
+    public DbSet<ExpressLocalizationCulture<int>> Cultures { get; set; }
+
+    // All localized resources will be saved in this table
+    public DbSet<ExpressLocalizationEntity<int>> LocalizationResources { get; set; }
+}
+````
+
+#### 2. Add new migration and apply it
+Create a new migration
+````
+add-migration ExpressLocalizationStores
+````
+Apply migration
+````
+update-database
+````
+#### 3. Add initial values
+Add items to the localization tables manually or seed the database with initial values as described here: [Seed DB with Initial Values](https://github.com/LazZiya/ExpressLocalization/wiki/Seed-DB-with-Initial-Values)
+
+#### 4. Add ExpressLocalization setup 
+Use ExpressLocalizatin with DB support in startup:
+````cs
+services.AddRazorPages()
+        .AddExpressLocalizationDB<ApplicationDbContext>();
+````
+
+Use localization middleware:
+````cs
+app.UseRequestLocalization();
+````
+
+Thats it, now you can continue by using [LocalizeTagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper). 
+
+### Applies to ExpressLocalization versions:
+ 5.0
