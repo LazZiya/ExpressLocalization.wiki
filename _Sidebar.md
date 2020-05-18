@@ -15,7 +15,7 @@
 - [Two Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Two-Resource-Files)
 - [Four Resource Files](https://github.com/LazZiya/ExpressLocalization/wiki/Four-Resource-Files)
 
-#### Loclization with DB
+#### Loclization with DB (NEW)
 - [Creating Localization DB](https://github.com/LazZiya/ExpressLocalization/wiki/DB-Localization-Setup)
 - [Seed DB with Initial Values](https://github.com/LazZiya/ExpressLocalization/wiki/Seed-DB-with-Initial-Values)
 
