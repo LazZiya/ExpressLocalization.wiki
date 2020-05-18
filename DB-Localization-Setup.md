@@ -45,5 +45,8 @@ app.UseRequestLocalization();
 
 Thats it, now you can continue by using [LocalizeTagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper). 
 
+#### Sample Repo:
+[ExpressLocalization Sample .net5](https://github.com/LazZiya/ExpressLocalizationSampleNet5)
+
 ### Applies to ExpressLocalization versions:
  5.0
