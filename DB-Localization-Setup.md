@@ -1,6 +1,8 @@
 ## Localization with DB Support
 Starting from v5 ExpressLocalization offers localization with DB support.
 
+> ### IMPORTANT: DB support still in beta mode and below instructions are subject to change till the final release of .net5 and then ExpressLocalization 5.</span>
+
 ### Setup for DB Localization
 #### 1. Add ExpressLocalization stores to the `ApplicationDbContext`:
 ````cs
