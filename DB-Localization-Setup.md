@@ -14,10 +14,13 @@ public class ApplicationDbContext : IdentityDbContext
     }
 
     // Cultures table will hold the supported cultures entities
-    public DbSet<ExpressLocalizationCulture<int>> Cultures { get; set; }
+    public DbSet<XLCultures> Cultures { get; set; }
 
-    // All localized resources will be saved in this table
-    public DbSet<ExpressLocalizationEntity<int>> LocalizationResources { get; set; }
+    // All resource keys will be saved in this table
+    public DbSet<XLCultures> Resources { get; set; }
+
+    // All locaized values will be saved in this table
+    public DbSet<XLTranslation> Translations { get; set; }
 }
 ````
 
