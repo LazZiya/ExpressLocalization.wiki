@@ -51,9 +51,19 @@ services.Configure<RequestLocalizationOptions>(ops =>
 ### RouteTemplateModelConvention
 Adds `{culture}` route segment to razor pages conventions.
 It was automatically added in previouse versions. New version requires manually adding the setup:
+#### Razor pages
 ````cs
 services.AddRazorPages()
-    .AddRazorPagesOptions(ops => { ops.Conventions?.Insert(0, new RouteTemplateModelConvention()); })
+    .AddRazorPagesOptions(ops => { ops.Conventions?.Insert(0, new RouteTemplateModelConventionRazorPages()); })
+    .AddExpressLocalization<LocSource>(ops =>
+    {
+        // ...
+    });
+````
+#### Mvc
+````cs
+services.AddMvc()
+    .AddMvcOptions(ops => { ops.Conventions?.Insert(0, new RouteTemplateModelConventionMvc()); })
     .AddExpressLocalization<LocSource>(ops =>
     {
         // ...
