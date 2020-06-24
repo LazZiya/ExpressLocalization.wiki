@@ -3,6 +3,7 @@
 
 ### Migration
 - [3.x to 4.0](https://github.com/LazZiya/ExpressLocalization/wiki/Migration-3.x-to-4.0)
+- [4.x to 5.0](https://github.com/LazZiya/ExpressLocalization/wiki/Migration-4.x-to-5.0)
 
 #### ExpressLocalization Setup
 - [Setup for Razor Pages](https://github.com/LazZiya/ExpressLocalization/wiki/Setup-for-Razor-Pages)
