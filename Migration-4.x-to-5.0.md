@@ -1,7 +1,7 @@
 ### Migration steps from 4.x to 5.0
-- [RequestLocalizationOptions](#request-localization-options)
-- [RouteSegmentRequestCultureProvider](#route-segment-request-culture-provider)
-- [RouteTemplateModelConvention](#route-template-model-convention)
+- [RequestLocalizationOptions](#requestlocalizationoptions)
+- [RouteSegmentRequestCultureProvider](#routesegmentrequestcultureprovider)
+- [RouteTemplateModelConvention](#routetemplatemodelconvention)
 
 ### RequestLocalizationOptions
 Property setup moved to startup
