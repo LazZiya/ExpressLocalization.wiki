@@ -1,5 +1,10 @@
-### ExpressLocalizationOptions
- - `RequestLocalizationOptions` property setup moved to startup
+### Migration steps from 4.x to 5.0
+- [RequestLocalizationOptions](#request-localization-options)
+- [RouteSegmentRequestCultureProvider](#route-segment-request-culture-provider)
+- [RouteTemplateModelConvention](#route-template-model-convention)
+
+### RequestLocalizationOptions
+Property setup moved to startup
 #### Old setup:
 It was a part of `ExpressLocalizationOptions`:
 ````cs
@@ -39,4 +44,16 @@ services.Configure<RequestLocalizationOptions>(ops =>
     // ...
     ops.RequestCultureProviders.Insert(0, new RouteSegmentRequestCultureProvider(cultures));
 });
+````
+
+### RouteTemplateModelConvention
+Adds `{culture}` route segment to razor pages conventions.
+It was automatically added in previouse versions. New version requires manually adding the setup:
+````cs
+services.AddRazorPages()
+    .AddRazorPagesOptions(ops => { ops.Conventions?.Insert(0, new RouteTemplateModelConvention()); })
+    .AddExpressLocalization<LocSource>(ops =>
+    {
+        // ...
+    });
 ````
