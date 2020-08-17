@@ -18,8 +18,6 @@
 
 #### Loclization with DB (NEW)
 - [Creating Localization DB](https://github.com/LazZiya/ExpressLocalization/wiki/DB-Localization-Setup)
-- [Seed DB with Initial Values](https://github.com/LazZiya/ExpressLocalization/wiki/Seed-DB-with-Initial-Values)
-
 #### Views Localization
 - [Localize TagHelper](https://github.com/LazZiya/ExpressLocalization/wiki/Localize-TagHelper)
 - [ISharedCultureLocalizer](https://github.com/LazZiya/ExpressLocalization/wiki/SharedCultureLocalizer)
